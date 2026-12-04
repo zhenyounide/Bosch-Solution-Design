@@ -1,4 +1,0 @@
-总窗口数 = COUNTROWS(diagnosis_results)
-异常窗口数 = CALCULATE([总窗口数], diagnosis_results[binary_pred] = "Abnormal")
-异常率 = DIVIDE([异常窗口数], [总窗口数])
-重度窗口数 = CALCULATE([总窗口数], diagnosis_results[severity_pred] = "Severe")
