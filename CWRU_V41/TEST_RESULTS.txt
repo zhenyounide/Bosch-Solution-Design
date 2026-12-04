@@ -1,0 +1,7 @@
+test_end_to_end (test_pipeline.PipelineTest.test_end_to_end) ... ok
+test_overlap_rejected (test_pipeline.PipelineTest.test_overlap_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.696s
+
+OK
