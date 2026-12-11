@@ -1,0 +1,21 @@
+{
+  "overlaps": {
+    "train/validation": [],
+    "train/test": [],
+    "validation/test": []
+  },
+  "duplicate_sample_ids": 0,
+  "split_mismatches": 0,
+  "records": {
+    "train": 20,
+    "validation": 10,
+    "test": 10
+  },
+  "windows": {
+    "train": 1151,
+    "validation": 590,
+    "test": 590
+  },
+  "scope": "原始记录级；不证明跨物理轴承独立性",
+  "passed": true
+}

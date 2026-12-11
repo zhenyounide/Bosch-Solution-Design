@@ -1,0 +1,12 @@
+﻿sample_id,source_file,split,load_hp,fault_true,fault_pred
+0HP/12k_Drive_End_B014_0_185.mat:22528,0HP/12k_Drive_End_B014_0_185.mat,validation,0,Ball,Inner_Race
+0HP/12k_Drive_End_B014_0_185.mat:34816,0HP/12k_Drive_End_B014_0_185.mat,validation,0,Ball,Inner_Race
+0HP/12k_Drive_End_OR014@6_0_197.mat:4096,0HP/12k_Drive_End_OR014@6_0_197.mat,validation,0,Outer_Race,Ball
+0HP/12k_Drive_End_OR014@6_0_197.mat:77824,0HP/12k_Drive_End_OR014@6_0_197.mat,validation,0,Outer_Race,Ball
+0HP/12k_Drive_End_OR014@6_0_197.mat:100352,0HP/12k_Drive_End_OR014@6_0_197.mat,validation,0,Outer_Race,Ball
+0HP/12k_Drive_End_OR014@6_0_197.mat:118784,0HP/12k_Drive_End_OR014@6_0_197.mat,validation,0,Outer_Race,Ball
+2HP/12k_Drive_End_B021_2_224.mat:69632,2HP/12k_Drive_End_B021_2_224.mat,validation,2,Ball,Outer_Race
+2HP/12k_Drive_End_B021_2_224.mat:83968,2HP/12k_Drive_End_B021_2_224.mat,validation,2,Ball,Outer_Race
+2HP/12k_Drive_End_B021_2_224.mat:98304,2HP/12k_Drive_End_B021_2_224.mat,validation,2,Ball,Outer_Race
+2HP/12k_Drive_End_B021_2_224.mat:108544,2HP/12k_Drive_End_B021_2_224.mat,validation,2,Ball,Outer_Race
+2HP/12k_Drive_End_B021_2_224.mat:112640,2HP/12k_Drive_End_B021_2_224.mat,validation,2,Ball,Outer_Race
